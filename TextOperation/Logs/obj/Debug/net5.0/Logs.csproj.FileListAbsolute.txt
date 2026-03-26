@@ -1,0 +1,15 @@
+C:\Users\stud\source\repos\TextOperation\Logs\bin\Debug\net5.0\Logs.exe
+C:\Users\stud\source\repos\TextOperation\Logs\bin\Debug\net5.0\Logs.deps.json
+C:\Users\stud\source\repos\TextOperation\Logs\bin\Debug\net5.0\Logs.runtimeconfig.json
+C:\Users\stud\source\repos\TextOperation\Logs\bin\Debug\net5.0\Logs.runtimeconfig.dev.json
+C:\Users\stud\source\repos\TextOperation\Logs\bin\Debug\net5.0\Logs.dll
+C:\Users\stud\source\repos\TextOperation\Logs\bin\Debug\net5.0\ref\Logs.dll
+C:\Users\stud\source\repos\TextOperation\Logs\bin\Debug\net5.0\Logs.pdb
+C:\Users\stud\source\repos\TextOperation\Logs\obj\Debug\net5.0\Logs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stud\source\repos\TextOperation\Logs\obj\Debug\net5.0\Logs.AssemblyInfoInputs.cache
+C:\Users\stud\source\repos\TextOperation\Logs\obj\Debug\net5.0\Logs.AssemblyInfo.cs
+C:\Users\stud\source\repos\TextOperation\Logs\obj\Debug\net5.0\Logs.csproj.CoreCompileInputs.cache
+C:\Users\stud\source\repos\TextOperation\Logs\obj\Debug\net5.0\Logs.dll
+C:\Users\stud\source\repos\TextOperation\Logs\obj\Debug\net5.0\ref\Logs.dll
+C:\Users\stud\source\repos\TextOperation\Logs\obj\Debug\net5.0\Logs.pdb
+C:\Users\stud\source\repos\TextOperation\Logs\obj\Debug\net5.0\Logs.genruntimeconfig.cache

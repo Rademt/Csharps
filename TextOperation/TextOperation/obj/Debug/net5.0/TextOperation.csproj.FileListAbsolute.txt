@@ -1,0 +1,16 @@
+C:\Users\stud\source\repos\TextOperation\TextOperation\bin\Debug\net5.0\TextOperation.exe
+C:\Users\stud\source\repos\TextOperation\TextOperation\bin\Debug\net5.0\TextOperation.deps.json
+C:\Users\stud\source\repos\TextOperation\TextOperation\bin\Debug\net5.0\TextOperation.runtimeconfig.json
+C:\Users\stud\source\repos\TextOperation\TextOperation\bin\Debug\net5.0\TextOperation.runtimeconfig.dev.json
+C:\Users\stud\source\repos\TextOperation\TextOperation\bin\Debug\net5.0\TextOperation.dll
+C:\Users\stud\source\repos\TextOperation\TextOperation\bin\Debug\net5.0\ref\TextOperation.dll
+C:\Users\stud\source\repos\TextOperation\TextOperation\bin\Debug\net5.0\TextOperation.pdb
+C:\Users\stud\source\repos\TextOperation\TextOperation\obj\Debug\net5.0\TextOperation.csproj.AssemblyReference.cache
+C:\Users\stud\source\repos\TextOperation\TextOperation\obj\Debug\net5.0\TextOperation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stud\source\repos\TextOperation\TextOperation\obj\Debug\net5.0\TextOperation.AssemblyInfoInputs.cache
+C:\Users\stud\source\repos\TextOperation\TextOperation\obj\Debug\net5.0\TextOperation.AssemblyInfo.cs
+C:\Users\stud\source\repos\TextOperation\TextOperation\obj\Debug\net5.0\TextOperation.csproj.CoreCompileInputs.cache
+C:\Users\stud\source\repos\TextOperation\TextOperation\obj\Debug\net5.0\TextOperation.dll
+C:\Users\stud\source\repos\TextOperation\TextOperation\obj\Debug\net5.0\ref\TextOperation.dll
+C:\Users\stud\source\repos\TextOperation\TextOperation\obj\Debug\net5.0\TextOperation.pdb
+C:\Users\stud\source\repos\TextOperation\TextOperation\obj\Debug\net5.0\TextOperation.genruntimeconfig.cache

@@ -1,0 +1,10 @@
+UPPERCASE:
+WRITING C# IS LIKE COMPOSING A SYMPHONY OF LOGIC AND STRUCTURE.
+STRICT TYPING AND ASYNCHRONOUS PATTERNS ENSURE YOUR CODE IS BOTH SAFE AND FAST.
+IN THE WORLD OF C#, CLARITY IS THE ULTIMATE SOPHISTICATION.
+PD22
+                    
+Number of characters in the file : 211
+                    
+Number of words in the file : 35
+                    
